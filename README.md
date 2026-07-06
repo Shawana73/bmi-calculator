@@ -19,8 +19,6 @@ A simple and responsive Flutter application that calculates the Body Mass Index 
 
 ##  Screenshots
 
-## 📸 Screenshots
-
 <p align="center">
   <img src="input_valid.png" alt="Input Screen" width="220"/>
   <img src="healthy_bmi.png" alt="Healthy BMI Result" width="220"/>
@@ -30,6 +28,32 @@ A simple and responsive Flutter application that calculates the Body Mass Index 
   <img src="underweight.png" alt="Underweight BMI Result" width="220"/>
   <img src="overweight.png" alt="Overweight BMI Result" width="220"/>
 </p>
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Shawana73/bmi-calculator.git
+```
+
+2. Navigate to the project folder
+
+```bash
+cd bmi-calculator
+```
+
+3. Install dependencies
+
+```bash
+flutter pub get
+```
+
+4. Run the application
+
+```bash
+flutter run
+```
 
 ##  Project Structure
 
