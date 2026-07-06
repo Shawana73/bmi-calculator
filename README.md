@@ -19,9 +19,17 @@ A simple and responsive Flutter application that calculates the Body Mass Index 
 
 ##  Screenshots
 
-> Screenshots are provided below.
+## 📸 Screenshots
 
-<!-- We'll add the images here in the next step -->
+<p align="center">
+  <img src="input_valid.png" alt="Input Screen" width="220"/>
+  <img src="healthy_bmi.png" alt="Healthy BMI Result" width="220"/>
+</p>
+
+<p align="center">
+  <img src="underweight.png" alt="Underweight BMI Result" width="220"/>
+  <img src="overweight.png" alt="Overweight BMI Result" width="220"/>
+</p>
 
 ##  Project Structure
 
